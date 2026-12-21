@@ -25,9 +25,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cnodejs%2Cnextjs%2Creact%2Chtml%2Ccss%2Ctailwind%2Cphp%2Cmysql%2Cexpress%2Cgit%2Cgithub%2Clinux%2Ccloudflare%2Cvercel%2Caws%2Cvscode%2Cnpm%2Cpostman%2Cbash&perline=7&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cnodejs%2Cnextjs%2Creact%2Chtml%2Ccss%2Ctailwind%2Cphp%2Cmysql%2Cexpress%2Cgit%2Cgithub%2Clinux%2Ccloudflare%2Cvercel%2Caws%2Cvscode%2Cnpm%2Cpostman%2Cbash&perline=7&theme=light" />
-    <img src="https://skillicons.dev/icons?i=js%2Cts%2Cnodejs%2Cnextjs%2Creact%2Chtml%2Ccss%2Ctailwind%2Cphp%2Cmysql%2Cexpress%2Cgit%2Cgithub%2Clinux%2Ccloudflare%2Cvercel%2Caws%2Cvscode%2Cnpm%2Cpostman%2Cbash&perline=7&theme=dark" alt="My Skills" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills.svg" />
+    <img src="./assets/skills.svg" alt="My Skills" />
   </picture>
 </p>
 
