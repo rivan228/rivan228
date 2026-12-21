@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="rivan228 ASCII terminal">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.float{animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-5px)}}
+.scan{animation:scan 4s linear infinite}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(280px)}}
+.fade{animation:fade 1.2s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+</style>
+<rect x="1" y="1" width="358" height="298" rx="12" fill="#0b1220" stroke="#14b8a6" stroke-width="2"/>
+<rect x="1" y="1" width="358" height="34" rx="12" fill="#111827"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="82" y="23" font-size="12" fill="#94a3b8">rivan228@github: ~/profile</text>
+<rect class="scan" x="8" y="40" width="344" height="22" fill="#14b8a6" opacity="0.07"/>
+<g class="float fade" font-size="15" fill="#2dd4bf" text-anchor="middle">
+<text x="180" y="78">    ____      </text>
+<text x="180" y="98">   / __ \     </text>
+<text x="180" y="118">  | |  | |    </text>
+<text x="180" y="138">  | |__| |_   </text>
+<text x="180" y="158">   \____/(_)  </text>
+</g>
+<g class="fade" text-anchor="middle">
+<text x="180" y="192" font-size="22" font-weight="700" fill="#f8fafc">RIVAN228</text>
+<text x="180" y="214" font-size="12" fill="#22c55e">M.Bagus Rivan Saputra</text>
+<text x="180" y="234" font-size="11" fill="#94a3b8">SMK TKJ · Tulungagung</text>
+</g>
+<text x="28" y="272" font-size="13" fill="#22c55e">rivan228@github:~$</text>
+<text x="178" y="272" font-size="13" fill="#e2e8f0">whoami</text>
+<rect class="blink" x="232" y="260" width="8" height="15" fill="#2dd4bf"/>
+</svg>
