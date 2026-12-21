@@ -1,36 +1,50 @@
 """Generate assets/skills.svg: animated grid with real technology logos.
 
 Run by .github/workflows/generate-card.yml (daily + manual).
-Each logo is downloaded from skillicons.dev one by one and embedded
-as a base64 data URI, so the local SVG renders on the profile.
-Tiles float with a staggered CSS animation.
+Each logo path is downloaded from the simple-icons CDN and inlined
+into the SVG, so the local file renders on the profile with no
+ external references. Tiles float with a staggered CSS animation.
 """
-import base64
 import html
+import re
 import urllib.request
 from pathlib import Path
 
-# (display name, skillicons id)
+# (display name, simple-icons slug, fallback brand color)
 SKILLS = [
-    ("JavaScript", "js"), ("TypeScript", "ts"), ("Node.js", "nodejs"),
-    ("Next.js", "nextjs"), ("React", "react"), ("HTML", "html"),
-    ("CSS", "css"), ("Tailwind", "tailwind"), ("PHP", "php"),
-    ("MySQL", "mysql"), ("Express", "express"), ("Git", "git"),
-    ("GitHub", "github"), ("Linux", "linux"), ("Cloudflare", "cloudflare"),
-    ("Vercel", "vercel"), ("AWS", "aws"), ("VS Code", "vscode"),
-    ("npm", "npm"), ("Postman", "postman"), ("Bash", "bash"),
+    ("JavaScript", "javascript", "#f7df1e"), ("TypeScript", "typescript", "#3178c6"),
+    ("Node.js", "nodedotjs", "#5fa04e"), ("Next.js", "nextdotjs", "#ffffff"),
+    ("React", "react", "#61dafb"), ("HTML", "html5", "#e34f26"),
+    ("CSS", "css", "#663399"), ("Tailwind", "tailwindcss", "#06b6d4"),
+    ("PHP", "php", "#777bb4"), ("MySQL", "mysql", "#4479a1"),
+    ("Express", "express", "#ffffff"), ("Git", "git", "#f05032"),
+    ("GitHub", "github", "#ffffff"), ("Linux", "linux", "#fcc624"),
+    ("Cloudflare", "cloudflare", "#f38020"), ("Vercel", "vercel", "#ffffff"),
+    ("AWS", "amazonwebservices", "#ff9900"), ("VS Code", "visualstudiocode", "#007acc"),
+    ("npm", "npm", "#cb3837"), ("Postman", "postman", "#ff6c37"),
+    ("Bash", "gnubash", "#4eaa25"),
 ]
 COLS = 7
 TILE_W, TILE_H, GAP, PAD = 84, 72, 10, 10
 OUT = Path("assets/skills.svg")
 
 
-def fetch_icon(icon_id: str) -> str:
-    url = f"https://skillicons.dev/icons?i={icon_id}&theme=dark"
+def fetch_logo(slug: str, color: str, x: int, y: int) -> str:
+    url = f"https://cdn.simpleicons.org/{slug}"
     req = urllib.request.Request(url, headers={"User-Agent": "rivan228-skills-generator"})
     with urllib.request.urlopen(req, timeout=30) as resp:
-        raw = resp.read()
-    return "data:image/svg+xml;base64," + base64.b64encode(raw).decode()
+        svg = resp.read().decode("utf-8")
+    path = re.search(r'<path[^>]* d="([^"]+)"', svg)
+    if not path:
+        raise ValueError(f"no path in {url}")
+    fill = re.search(r'fill="(#[0-9a-fA-F]{3,8})"', svg)
+    brand = fill.group(1) if fill else color
+    if brand.lower() in ("#000", "#000000"):
+        brand = "#ffffff"
+    return (
+        f'<g transform="translate({x + TILE_W // 2 - 19} {y + 6}) scale(1.5833)">'
+        f'<path fill="{brand}" d="{path.group(1)}"/></g>'
+    )
 
 
 def build_svg() -> str:
@@ -38,17 +52,14 @@ def build_svg() -> str:
     width = PAD * 2 + COLS * TILE_W + (COLS - 1) * GAP
     height = PAD * 2 + rows * TILE_H + (rows - 1) * GAP
     tiles = []
-    for i, (name, icon_id) in enumerate(SKILLS):
+    for i, (name, slug, color) in enumerate(SKILLS):
         x = PAD + (i % COLS) * (TILE_W + GAP)
         y = PAD + (i // COLS) * (TILE_H + GAP)
         delay = (i % COLS) * 0.18 + (i // COLS) * 0.35
         try:
-            logo = (
-                f'<image href="{fetch_icon(icon_id)}" x="{x + TILE_W // 2 - 19}" '
-                f'y="{y + 6}" width="38" height="38"/>'
-            )
+            logo = fetch_logo(slug, color, x, y)
         except Exception as exc:
-            print(f"icon {icon_id} failed: {exc}")
+            print(f"logo {slug} failed: {exc}")
             logo = f'<text x="{x + TILE_W // 2}" y="{y + 32}" class="name">{html.escape(name[:2])}</text>'
         tiles.append(
             f'<g class="tile" style="animation-delay:{delay:.2f}s">'
