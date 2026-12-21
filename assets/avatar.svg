@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="rivan228 ASCII avatar">
-<!-- avatar-sha256: d356169deabad3c810b3a0c5184214e5a5877c8b2dd1b9c01775f9189a9756c8 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="ASCII avatar rivan228">
+<!-- avatar-sha256:d356169deabad3c810b3a0c5184214e5a5877c8b2dd1b9c01775f9189a9756c8 -->
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.row{font-size:5.2px;letter-spacing:0;fill:#2dd4bf;animation:in .6s ease both}
+.row{font-size:4.9px;letter-spacing:0;fill:#2dd4bf;animation:in .6s ease both}
 @keyframes in{from{opacity:0}to{opacity:1}}
 .blink{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
@@ -17,64 +17,68 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 <circle cx="180" cy="146" r="102" fill="none" stroke="#14b8a6" stroke-opacity="0.35"/>
 <g clip-path="url(#round)">
 <rect class="scan" x="8" y="40" width="344" height="22" fill="#14b8a6" opacity="0.07"/>
-<text class="row" style="animation-delay:0.000s" x="180" y="48.0" text-anchor="middle">                                       @@@@@@@@@@@@@@@@@@                                       </text>
-<text class="row" style="animation-delay:0.025s" x="180" y="51.5" text-anchor="middle">                                 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                                 </text>
-<text class="row" style="animation-delay:0.050s" x="180" y="54.9" text-anchor="middle">                             @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                             </text>
-<text class="row" style="animation-delay:0.075s" x="180" y="58.4" text-anchor="middle">                         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                         </text>
-<text class="row" style="animation-delay:0.100s" x="180" y="61.8" text-anchor="middle">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </text>
-<text class="row" style="animation-delay:0.125s" x="180" y="65.2" text-anchor="middle">                    x#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                    </text>
-<text class="row" style="animation-delay:0.150s" x="180" y="68.7" text-anchor="middle">                  :*#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                  </text>
-<text class="row" style="animation-delay:0.175s" x="180" y="72.2" text-anchor="middle">                ·;+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                </text>
-<text class="row" style="animation-delay:0.200s" x="180" y="75.6" text-anchor="middle">               :;*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@              </text>
-<text class="row" style="animation-delay:0.225s" x="180" y="79.0" text-anchor="middle">              ::*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@            </text>
-<text class="row" style="animation-delay:0.250s" x="180" y="82.5" text-anchor="middle">             ·:+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@           </text>
-<text class="row" style="animation-delay:0.275s" x="180" y="86.0" text-anchor="middle">            .;:@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%%%@@@@@@@@@@@@          </text>
-<text class="row" style="animation-delay:0.300s" x="180" y="89.4" text-anchor="middle">            :·@@@@@@@@@@@@@@@@@+%@@*@@@@@@@@@@@@@@@@@@@@@@@@@*            @@@@@@@@@@@@@         </text>
-<text class="row" style="animation-delay:0.325s" x="180" y="92.8" text-anchor="middle">           :·%@@@@@@@@@@@@@%#@%*;@+#@@@@@@@@@@@@@@@@@@@@@@@@@x            @@@@@@@@@@@@@@@       </text>
-<text class="row" style="animation-delay:0.350s" x="180" y="96.3" text-anchor="middle">           :;@@@@@@@@@@@@@@#+@*@#;%@@@@@@@@@@@@@@@@@@@@@@@@@@x            @@@@@@@@@@@@@@@@      </text>
-<text class="row" style="animation-delay:0.375s" x="180" y="99.8" text-anchor="middle">           ;@@@@@@@@@@@@@@@@+*%@@:%@@@@@@@@@@@@@@@@@@@@@@@@@@x            @@@@@@@@@@@@@@@@      </text>
-<text class="row" style="animation-delay:0.400s" x="180" y="103.2" text-anchor="middle">           ;@@@@@@@@@@@@@@@@@·@@*x%@@@@@@@@@@@@@@@@@@@@@@@@@@x            @@@@@@@@@@@@@@@@@     </text>
-<text class="row" style="animation-delay:0.425s" x="180" y="106.7" text-anchor="middle">           %@@@@@@@@@@@@@@@@@;+#*@@%@@@@@@@@@#·+#@@@@@@@@@@@@x            @@@@@@@@@@@@@x:;@+    </text>
-<text class="row" style="animation-delay:0.450s" x="180" y="110.1" text-anchor="middle">          ·@@@@@@@@@@@@@@@@@*#**@@*x@@@@@@@@#    ·*#@@@@@@@@@x            @@@@@@@@@@%;.   **    </text>
-<text class="row" style="animation-delay:0.475s" x="180" y="113.5" text-anchor="middle">          x@@@@@@@@@@@@@@@@@#@@@@%·;@@@@@@@#        ·*@@@@@@@x            @@@@@@@#;.      ·:    </text>
-<text class="row" style="animation-delay:0.500s" x="180" y="117.0" text-anchor="middle">         x@@@@@@@@@@@@@@@@@@@@@@#:  @@@@@@@.           :*@@@@*            @@@@#+.          ;;   </text>
-<text class="row" style="animation-delay:0.525s" x="180" y="120.5" text-anchor="middle">       .x@@@@@@@@@@@@@@@@@@@@@@@+   *@@#@@.               :x@x            @@*·             ·@:  </text>
-<text class="row" style="animation-delay:0.550s" x="180" y="123.9" text-anchor="middle">     .;%x;%@@@@@@@@@@@@@@@@@@@%*·  ·:#@@#.                  .·            ·                :@@: </text>
-<text class="row" style="animation-delay:0.575s" x="180" y="127.4" text-anchor="middle">   .;;++.·#@@@@@@@@@@@@@@@@@#@%*     .%@% ..                                               ;@@# </text>
-<text class="row" style="animation-delay:0.600s" x="180" y="130.8" text-anchor="middle"> ··..:·  .#@@@@@@@@@@@@@@@@@#@;.      :*#@:;;                                              ;+.  </text>
-<text class="row" style="animation-delay:0.625s" x="180" y="134.2" text-anchor="middle">          #@@@@@@@@@@@@@@@@@#%         :·:%x#;:   ·:.·;:.                                ·*#·   </text>
-<text class="row" style="animation-delay:0.650s" x="180" y="137.7" text-anchor="middle">         ;@@@@@@@@@@@@@@@@@@@%....      :  .·%+::.·;**;:+*:.···     ;.                ·+#@@@@%x;</text>
-<text class="row" style="animation-delay:0.675s" x="180" y="141.2" text-anchor="middle">       ·%@@@@@@@@@@@@@@@@@@@@@@@@@%*+**+··.  :* +*+:·+;+*@@#x**x;    *             .+#@@@%#@%:+%</text>
-<text class="row" style="animation-delay:0.700s" x="180" y="144.6" text-anchor="middle">     .;%@@@@@@@@@@@@@@@@@@@@@%%@@@@@@@@@@*.·*   .+ :  :x#%+;+;;**;·  :+         .+#@@@@@@@xx;*.·</text>
-<text class="row" style="animation-delay:0.725s" x="180" y="148.1" text-anchor="middle">    :xx#@@@@@@@@@@@@@@@@@@@@@x ;@*+#@@@@##@*·   .*   ·;+·  .       ;: ·+        .;%@@@@@@@#::.  </text>
-<text class="row" style="animation-delay:0.750s" x="180" y="151.5" text-anchor="middle">  ·*@@@@@@@@@@@@@@@@@@@@@@@@@@;%x#%+x##%***:    ::·*@@@x. ;x·     +x··:#           .;%@@@@@#:   </text>
-<text class="row" style="animation-delay:0.775s" x="180" y="154.9" text-anchor="middle"> ;#%%x*;*#@@@@@@@@@@@@@@@@@+#@#x·x*·;++:.      .##@@@@@@@@%++;··:;:.+@@·              .;#@@@@%: </text>
-<text class="row" style="animation-delay:0.800s" x="180" y="158.4" text-anchor="middle">:;.    ·%@@@@@@@@@@@@@@@@@@%+#xx+           .+*#@@@@@@@@@@@@%*+x**x@@@*               :  .;x**+·</text>
-<text class="row" style="animation-delay:0.825s" x="180" y="161.9" text-anchor="middle">     .*##@@@@@@@@@@@@@@@@@@@#**:;        .;%@@@@@@@@@@@@@@@@@@@@@@@@@#     .          x#;.  ++: </text>
-<text class="row" style="animation-delay:0.850s" x="180" y="165.3" text-anchor="middle">    ;#x+*#@@@@@@@@@@@@@@@@@@@@*·        ;@@@@@@@@@@@@@@@@@@@@@@@@@@@#;              . ·@@@#++x% </text>
-<text class="row" style="animation-delay:0.875s" x="180" y="168.8" text-anchor="middle">  ·;;;+++@@@@@@@@@@@@@@@@@@@#%%x·        *@@@@@@@@@@@@@@@@@@x+@@@@@@%. . x+.        ;· #@@@@@#· </text>
-<text class="row" style="animation-delay:0.900s" x="180" y="172.2" text-anchor="middle">  . .*·.#%@@@@@@@@@@@@@@@@@@@x*@%;        x@@@@@@@@@@@@@@%;. .@@@@@@; ;··##@*:       #.;@@@@@·  </text>
-<text class="row" style="animation-delay:0.925s" x="180" y="175.7" text-anchor="middle">    · :#*#@@@@:*@@@@@@@@@@@@@+:++;;:.      x@@@@@@@@@@%;.    .@@%x;:·x*   @@@@#*·    x#·x@@@:   </text>
-<text class="row" style="animation-delay:0.950s" x="180" y="179.1" text-anchor="middle">     +%+@@@@+ .@;*@@@@@@@@@@@#     ··:.     %@@@@@##+.       :#x+·:*@%    @@@@@@@#+· ;@*xx@:    </text>
-<text class="row" style="animation-delay:0.975s" x="180" y="182.6" text-anchor="middle">    .·+%%%*.  #: +@@@@@@@@@@@@%              #@@#+.          :%#%#@@*     @@@@@@@@@@#*x@@@·     </text>
-<text class="row" style="animation-delay:1.000s" x="180" y="186.0" text-anchor="middle">    ·:++·    +.  ;@@x.x@@@@@@@@%.             ;·             .@@@@#:      @@@@@@@@@@@@; ;;      </text>
-<text class="row" style="animation-delay:1.025s" x="180" y="189.5" text-anchor="middle">     .          .@#:  +@@@@@@@@@@+       .····    .          ·@@#:        @@@@@@@@@@@@@:        </text>
-<text class="row" style="animation-delay:1.050s" x="180" y="192.9" text-anchor="middle">               ;#;    +@@#@@@@@@@@#:     ;x%:..   ·:;+:      .@;          @@@@@@#@@@@@@@+.      </text>
-<text class="row" style="animation-delay:1.075s" x="180" y="196.3" text-anchor="middle">             .;;      #%+x@@@@@@@@@@#:    .;                 ;. ;         @@@@@@*+*x%%%%%+      </text>
-<text class="row" style="animation-delay:1.100s" x="180" y="199.8" text-anchor="middle">             .       +;.x@@@@@@@@@@@@@%·                   :x*+         ::#@@@**%+;+;·.         </text>
-<text class="row" style="animation-delay:1.125s" x="180" y="203.2" text-anchor="middle">                    +:.*@*@@@@@@@@@@@@@@x·               ;%x*;%.         x%@@@#. ·::;··         </text>
-<text class="row" style="animation-delay:1.150s" x="180" y="206.7" text-anchor="middle">                   .·.·#%@#:x@@@@@@@@@@@@@x·          .+%%+++*####++@@###* *@@@+                </text>
-<text class="row" style="animation-delay:1.175s" x="180" y="210.2" text-anchor="middle">                .... .xxx;  %@@:*@@@@@@@@@@@x·.    .:x%x+;;*%@@@@@· :#@@#@; .*@*;·              </text>
-<text class="row" style="animation-delay:1.200s" x="180" y="213.6" text-anchor="middle">                   .:+%+   x@#x+#@@@@@@@@@@@@@@x*x@%x*;+%#@@@@@@@@*.  ;@x;%+   :+x:.            </text>
-<text class="row" style="animation-delay:1.225s" x="180" y="217.1" text-anchor="middle">                  .·      *%;#@@@@@@@@@@@@@@@@@@@#@%%#@@@@@@@@@@@@@@x·  **·;:·.                 </text>
-<text class="row" style="animation-delay:1.250s" x="180" y="220.5" text-anchor="middle">                       .;x@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%; ·                      </text>
-<text class="row" style="animation-delay:1.275s" x="180" y="224.0" text-anchor="middle">                  +*x#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*:                     </text>
-<text class="row" style="animation-delay:1.300s" x="180" y="227.4" text-anchor="middle">                    @@@@@##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@#@##@@@                    </text>
-<text class="row" style="animation-delay:1.325s" x="180" y="230.9" text-anchor="middle">                      ##%##@@@@@##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@###%%%                      </text>
-<text class="row" style="animation-delay:1.350s" x="180" y="234.3" text-anchor="middle">                         %#@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@@@@@@@@@@@@#@%                         </text>
-<text class="row" style="animation-delay:1.375s" x="180" y="237.8" text-anchor="middle">                             @@@@@@#@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                             </text>
-<text class="row" style="animation-delay:1.400s" x="180" y="241.2" text-anchor="middle">                                 @###@@@@@@@@@@@@@@@@@@@%%@@@@@                                 </text>
-<text class="row" style="animation-delay:1.425s" x="180" y="244.7" text-anchor="middle">                                       @@@@@@@@@@@@@@@@@#                                       </text>
+<text class="row" style="animation-delay:0.000s" x="180" y="44.0" text-anchor="middle">                                           ··················</text>
+<text class="row" style="animation-delay:0.020s" x="180" y="47.3" text-anchor="middle">                                    ································</text>
+<text class="row" style="animation-delay:0.040s" x="180" y="50.6" text-anchor="middle">                                ········································</text>
+<text class="row" style="animation-delay:0.060s" x="180" y="53.9" text-anchor="middle">                            ················································</text>
+<text class="row" style="animation-delay:0.080s" x="180" y="57.2" text-anchor="middle">                         ······················································</text>
+<text class="row" style="animation-delay:0.100s" x="180" y="60.5" text-anchor="middle">                      +;··························································</text>
+<text class="row" style="animation-delay:0.120s" x="180" y="63.8" text-anchor="middle">                    ++:·····························································</text>
+<text class="row" style="animation-delay:0.140s" x="180" y="67.1" text-anchor="middle">                  ;**·································································</text>
+<text class="row" style="animation-delay:0.160s" x="180" y="70.4" text-anchor="middle">                :;*+····································································</text>
+<text class="row" style="animation-delay:0.180s" x="180" y="73.7" text-anchor="middle">               :;*+······································································</text>
+<text class="row" style="animation-delay:0.200s" x="180" y="77.0" text-anchor="middle">              :;*+·········································································</text>
+<text class="row" style="animation-delay:0.220s" x="180" y="80.3" text-anchor="middle">             ·;*+···········································································</text>
+<text class="row" style="animation-delay:0.240s" x="180" y="83.6" text-anchor="middle">            ·;+*······················:····························;:::::::::::;··············</text>
+<text class="row" style="animation-delay:0.260s" x="180" y="86.9" text-anchor="middle">            ;+*···················*··:*···························:+·:·········+:··············</text>
+<text class="row" style="animation-delay:0.280s" x="180" y="90.2" text-anchor="middle">           :;x:···············;··*+*·*····························:;           ;:···············</text>
+<text class="row" style="animation-delay:0.300s" x="180" y="93.5" text-anchor="middle">           :+*················*·:+·+*:····························:;           ;:················</text>
+<text class="row" style="animation-delay:0.320s" x="180" y="96.8" text-anchor="middle">           ;;·················;*+:·:x·····························:;           ;:·················</text>
+<text class="row" style="animation-delay:0.340s" x="180" y="100.1" text-anchor="middle">           :;··················*+··*+;····························:;           ;:·················:</text>
+<text class="row" style="animation-delay:0.360s" x="180" y="103.4" text-anchor="middle">           ;:··················;x.++·.:··········:+:··············:;           ;:··············:+··+</text>
+<text class="row" style="animation-delay:0.380s" x="180" y="106.7" text-anchor="middle">          ·+···················*;*;··;;··········+::;;:.··········:;           ;:···········:;;:;+·+</text>
+<text class="row" style="animation-delay:0.400s" x="180" y="110.0" text-anchor="middle">          ;:··················;;·:··;*+·········+·   ·:;;:········:;           ;:·······.:;;:·  ·+*;·</text>
+<text class="row" style="animation-delay:0.420s" x="180" y="113.3" text-anchor="middle">         ;;························:+;+········+·       ·;;;:·····:;           ;:····.:;;:·      :*;;</text>
+<text class="row" style="animation-delay:0.440s" x="180" y="116.6" text-anchor="middle">       ·;;·························+; ;:··;···+·           ·;;;:··:;           ;:··:;;:·         ·+;:+</text>
+<text class="row" style="animation-delay:0.460s" x="180" y="119.9" text-anchor="middle">     .:;;+;······················:;+·:+*·····+·               :;;::;           ;::;;:             ;;·;</text>
+<text class="row" style="animation-delay:0.480s" x="180" y="123.2" text-anchor="middle">   ·:;;+++*:·····················*+; ::;;··:+;:·                 ::·           ·::                ;:··:</text>
+<text class="row" style="animation-delay:0.500s" x="180" y="126.5" text-anchor="middle"> :;+;+++;;;;··················:::+;·    ;+;::++;:                                                 +··::</text>
+<text class="row" style="animation-delay:0.520s" x="180" y="129.8" text-anchor="middle"> ;;::;;:. +···················:·++·     ·;++··++;;:·  ·:·:;;:.                                  ·:+;+:·</text>
+<text class="row" style="animation-delay:0.540s" x="180" y="133.1" text-anchor="middle">;    ··  ·+···················::+: .     ·;++;;;;*+;::++++**+;;······   ·::                  .:;;:·:;;:+</text>
+<text class="row" style="animation-delay:0.560s" x="180" y="136.4" text-anchor="middle">;       :;:····················.++;;;+;;;;;;;;::+;++;;+*++;+*+;;;+*+;:· ·;;;·              :;;:·····::·;</text>
+<text class="row" style="animation-delay:0.580s" x="180" y="139.7" text-anchor="middle">;     ·;;························:···;++*+++*+;:;;++;;+;+++*+:···;++:;;:··++;           :;;;····:+··;*++</text>
+<text class="row" style="animation-delay:0.600s" x="180" y="143.0" text-anchor="middle">;    :;+;······················::·······.····+*;;;::+;+:::+*;:;+*+*****++::;;;        :;:········:++++++</text>
+<text class="row" style="animation-delay:0.620s" x="180" y="146.3" text-anchor="middle">;  :;;+;·······················;**:·*+······:·:+;·  ;;;·:;;++++;;:::::::++;++;;       ·;::········+*+;·;</text>
+<text class="row" style="animation-delay:0.640s" x="180" y="149.6" text-anchor="middle">;·++;···························+*;+·+*+;;+++;:;:  :+++;:···+;+;·;:   ·;·;*+*·;         ·:;;:······++: ;</text>
+<text class="row" style="animation-delay:0.660s" x="180" y="152.9" text-anchor="middle">+;+;··:·;;:··················*:··;;x·;+;;;+;::·  ·:;;;········:+*+++++++++;·:+·            ·;;:······::+</text>
+<text class="row" style="animation-delay:0.680s" x="180" y="156.2" text-anchor="middle">*;;;;::+*;···················:*;:++++;:·::·.   :;;+:············:++*+*++;···:;  .           ·;+;;::;+;;*</text>
+<text class="row" style="animation-delay:0.700s" x="180" y="159.5" text-anchor="middle"> :·  :;;:·····················:+++++;       :;;:·····················.······+   ·::·        ;+;;;;;+**+</text>
+<text class="row" style="animation-delay:0.720s" x="180" y="162.8" text-anchor="middle">   ·;;:+;;······················+++:.     .;:······························*;  ··:;;·     ·::;:··:;**;;</text>
+<text class="row" style="animation-delay:0.740s" x="180" y="166.1" text-anchor="middle"> ·:;;+++++·····················::++;       ;:·····················:·····.·*+:·;++;:·      :+;;:·····:;;</text>
+<text class="row" style="animation-delay:0.760s" x="180" y="169.4" text-anchor="middle">  +;++++*::····················;+;;;;·      ;:··················;;*·······;;;;*:;;;;:     ·+:*;······;</text>
+<text class="row" style="animation-delay:0.780s" x="180" y="172.7" text-anchor="middle">  ··;+++:+;·····+··············;++:++;:·     ;:··············:;;: ;·····:+*+:+;+:···:;;:   ;:;*;····;;</text>
+<text class="row" style="animation-delay:0.800s" x="180" y="176.0" text-anchor="middle">   ·:+;:+:···.:*+·:············:*;++++++;:    ;:··········:;;:    +··;*+**;·+· +:······;;;·:;·**;··;;</text>
+<text class="row" style="animation-delay:0.820s" x="180" y="179.3" text-anchor="middle">    :;;*;·.·:;;+·+*·············:+ . :;;;;·    +:·····;;;;:.     :+;++*;;.·+:  ;:········:;;*·::;;:;</text>
+<text class="row" style="animation-delay:0.840s" x="180" y="182.6" text-anchor="middle">    :;+;++;;;·;:;:;····:·········;;             +:··:;;:·        ·+:·····:+:   ;:···········:+:··;;</text>
+<text class="row" style="animation-delay:0.860s" x="180" y="185.9" text-anchor="middle">    ;++++;:. ;;;· +··:;*:·········:;:        ·· ·;:;:             +·····;;·    ;:············:*;:;</text>
+<text class="row" style="animation-delay:0.880s" x="180" y="189.2" text-anchor="middle">     +;:·   ·:: ·;:·;;·:;···········;;·    ·;:;;;;;· :;;:::·      +···;;:      ;:·············:;·</text>
+<text class="row" style="animation-delay:0.900s" x="180" y="192.5" text-anchor="middle">               :;:;;:  ;;··:·········:;;·  :+;+++::· :;;;;+;·     +·;;:        ;:·····::::·····:+;</text>
+<text class="row" style="animation-delay:0.920s" x="180" y="195.8" text-anchor="middle">             ·;+;;:   .+·:++···········:;;···;;;:       ····    ·;;++;;·     ··+······;*+++;;:::+</text>
+<text class="row" style="animation-delay:0.940s" x="180" y="199.1" text-anchor="middle">             :;:·    ·;;+*;··············:;;· ··              ·;;;;;;;:      ·;*:···:+:;*+;***;:</text>
+<text class="row" style="animation-delay:0.960s" x="180" y="202.4" text-anchor="middle">                    ·;;++;·+:··············:;;·             :;;:+;+:+:::·:::::+;;····;+:;++**+;</text>
+<text class="row" style="animation-delay:0.980s" x="180" y="205.7" text-anchor="middle">                    :;++*·;:·;;··············:;;·        ·:;;;;++++:;:::*::::::;*:····+:··::;;</text>
+<text class="row" style="animation-delay:1.000s" x="180" y="209.0" text-anchor="middle">                ·;;;;;;+;;;:;;+···*············:;;:···::;;;:;++*+;······+;:·····;+;:.:*+:</text>
+<text class="row" style="animation-delay:1.020s" x="180" y="212.3" text-anchor="middle">                ·::::;++;+;:·+···**··············::++;:;;;+**;;:·······:+:;;:·++:;;;;:;;;;:</text>
+<text class="row" style="animation-delay:1.040s" x="180" y="215.6" text-anchor="middle">                   :;;;;::··+:;+·;················.:;;·;++;;·············;;;;;:**++;;::::</text>
+<text class="row" style="animation-delay:1.060s" x="180" y="218.9" text-anchor="middle">                   ·:. ··:;+·;*························.···················:;;+:+;;;;;·</text>
+<text class="row" style="animation-delay:1.080s" x="180" y="222.2" text-anchor="middle">                  :::;;;::·.··················································:+;:</text>
+<text class="row" style="animation-delay:1.100s" x="180" y="225.5" text-anchor="middle">                    ···········:·········································:::.·.·:;;;</text>
+<text class="row" style="animation-delay:1.120s" x="180" y="228.8" text-anchor="middle">                      ····:::·.····:······································::.:::::</text>
+<text class="row" style="animation-delay:1.140s" x="180" y="232.1" text-anchor="middle">                         ::::······:·····································::::;;</text>
+<text class="row" style="animation-delay:1.160s" x="180" y="235.4" text-anchor="middle">                            :·······························:·········.·.:.:</text>
+<text class="row" style="animation-delay:1.180s" x="180" y="238.7" text-anchor="middle">                                :·····:::························.······</text>
+<text class="row" style="animation-delay:1.200s" x="180" y="242.0" text-anchor="middle">                                    ::::····················:::····:</text>
+<text class="row" style="animation-delay:1.220s" x="180" y="245.3" text-anchor="middle">                                           ·················:</text>
 </g>
 <text x="180" y="262" font-size="15" font-weight="700" fill="#f8fafc" text-anchor="middle">RIVAN228</text>
 <text x="28" y="290" font-size="12" fill="#22c55e">rivan228@github:~$</text>
