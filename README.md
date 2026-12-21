@@ -53,8 +53,10 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rivan228/rivan228/pacman-output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rivan228/rivan228/pacman-output/pacman-contribution-graph.svg" />
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/rivan228/rivan228/pacman-output/pacman-contribution-graph.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rivan228/rivan228/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rivan228/rivan228/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rivan228/rivan228/output/github-contribution-grid-snake.svg" />
   </picture>
+  <br>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rivan228&bg_color=0d1117&color=2dd4bf&line=14b8a6&point=22c55e&area=true&hide_border=true&custom_title=rivan228%27s%20Contribution%20Graph" alt="rivan228 contribution graph" width="100%" />
 </div>
