@@ -23,12 +23,12 @@ jobs:
         run: python scripts/generate_skills.py
       - name: Commit skills.svg if changed
         run: |
-          if git diff --quiet -- assets/skills.svg; then
+          git add assets/skills.svg
+          if git diff --cached --quiet; then
             echo "skills.svg unchanged, nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/skills.svg
           git commit -m "Update animated skills grid"
           git push
