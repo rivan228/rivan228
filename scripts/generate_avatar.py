@@ -67,8 +67,7 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
 <text x="82" y="23" font-size="12" fill="#94a3b8">rivan228@github: ~/profile</text>
 <rect class="scan" x="8" y="40" width="344" height="22" fill="#14b8a6" opacity="0.07"/>
 {body}
-<text x="180" y="252" font-size="15" font-weight="700" fill="#f8fafc" text-anchor="middle">RIVAN228</text>
-<text x="180" y="268" font-size="10" fill="#22c55e" text-anchor="middle">status : pelajar smk jurusan tkj</text>
+<text x="180" y="262" font-size="15" font-weight="700" fill="#f8fafc" text-anchor="middle">RIVAN228</text>
 <text x="28" y="290" font-size="12" fill="#22c55e">rivan228@github:~$</text>
 <text x="172" y="290" font-size="12" fill="#e2e8f0">whoami</text>
 <rect class="blink" x="222" y="279" width="8" height="14" fill="#2dd4bf"/>
