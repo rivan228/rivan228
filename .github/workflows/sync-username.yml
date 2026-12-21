@@ -1,0 +1,36 @@
+name: Sync Username
+
+on:
+  schedule:
+    - cron: "37 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-username:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync username occurrences to repository owner
+        env:
+          CURRENT_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/sync_username.py
+      - name: Commit if username changed
+        run: |
+          if git diff --quiet; then
+            echo "Username unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Sync username to ${{ github.repository_owner }}"
+          git push
