@@ -25,9 +25,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,react,html,css,tailwind,php,mysql,express,git,github,linux,cloudflare,vercel,aws,vscode,npm,postman,bash&perline=6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,react,html,css,tailwind,php,mysql,express,git,github,linux,cloudflare,vercel,aws,vscode,npm,postman,bash&perline=6" />
-    <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,react,html,css,tailwind,php,mysql,express,git,github,linux,cloudflare,vercel,aws,vscode,npm,postman,bash&perline=6" alt="My Skills" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cnodejs%2Cnextjs%2Creact%2Chtml%2Ccss%2Ctailwind%2Cphp%2Cmysql%2Cexpress%2Cgit%2Cgithub%2Clinux%2Ccloudflare%2Cvercel%2Caws%2Cvscode%2Cnpm%2Cpostman%2Cbash&perline=7&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cnodejs%2Cnextjs%2Creact%2Chtml%2Ccss%2Ctailwind%2Cphp%2Cmysql%2Cexpress%2Cgit%2Cgithub%2Clinux%2Ccloudflare%2Cvercel%2Caws%2Cvscode%2Cnpm%2Cpostman%2Cbash&perline=7&theme=light" />
+    <img src="https://skillicons.dev/icons?i=js%2Cts%2Cnodejs%2Cnextjs%2Creact%2Chtml%2Ccss%2Ctailwind%2Cphp%2Cmysql%2Cexpress%2Cgit%2Cgithub%2Clinux%2Ccloudflare%2Cvercel%2Caws%2Cvscode%2Cnpm%2Cpostman%2Cbash&perline=7&theme=dark" alt="My Skills" />
   </picture>
 </p>
 
