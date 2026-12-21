@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <img src="./assets/avatar.svg" height="340" alt="rivan228 ASCII profile" />
-    <img src="./assets/profile_card.svg" height="340" alt="rivan228 profile card" />
+    <img src="./assets/avatar.svg?v=sketch" height="315" alt="rivan228 ASCII profile" />
+    <img src="./assets/profile_card.svg" height="315" alt="rivan228 profile card" />
   </picture>
 </p>
 
