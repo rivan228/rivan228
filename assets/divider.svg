@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="img" aria-label="animated gradient divider">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#14b8a6"/>
+      <stop offset="0.5" stop-color="#2dd4bf"/>
+      <stop offset="0.75" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;0" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="10" width="900" height="3" rx="1.5" fill="url(#g)"/>
+  <circle cy="11.5" r="5" fill="#2dd4bf">
+    <animate attributeName="cx" values="20;880;20" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="11.5" r="3" fill="#22c55e">
+    <animate attributeName="cx" values="880;20;880" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
