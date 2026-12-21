@@ -8,7 +8,7 @@ from PIL import Image, ImageFilter, ImageOps
 
 USERNAME = "rivan228"
 SOURCE = Path("assets/ascii-source.png")
-OUT = Path("assets/avatar.svg")
+OUT = Path("assets/ascii-card.svg")
 COLS = 118
 ROWS = 76
 RAMP = ".·:;+*x%#@"
@@ -20,7 +20,7 @@ def to_ascii_lines(raw: bytes) -> list[str]:
     img = Image.alpha_composite(background, img).convert("L")
     # Crop kepala + bahu sketsa supaya wajah besar dan tidak gepeng.
     w, h = img.size
-    img = img.crop((int(w * 0.12), 0, int(w * 0.88), int(h * 0.58)))
+    img = img.crop((int(w * 0.14), int(h * 0.02), int(w * 0.86), int(h * 0.56)))
     img = ImageOps.autocontrast(img, cutoff=0)
     img = img.filter(ImageFilter.UnsharpMask(radius=2, percent=220, threshold=1))
     edges = img.filter(ImageFilter.GaussianBlur(0.6)).filter(ImageFilter.FIND_EDGES)
@@ -90,10 +90,10 @@ def main() -> None:
     svg = build_svg(to_ascii_lines(raw), digest)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     if OUT.exists() and OUT.read_text(encoding="utf-8") == svg:
-        print("avatar.svg unchanged")
+        print("ascii-card.svg unchanged")
         return
     OUT.write_text(svg, encoding="utf-8")
-    print(f"avatar.svg updated from {SOURCE} sha256={digest}")
+    print(f"ascii-card.svg updated from {SOURCE} sha256={digest}")
 
 
 if __name__ == "__main__":
