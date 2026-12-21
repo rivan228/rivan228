@@ -1,3 +1,5 @@
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4200&pause=1400&color=2DD4BF&center=true&vCenter=true&width=720&lines=Web+Developer+%26+Vibe+Coder;Siswa+SMK+Teknik+Komputer+%26+Jaringan;Membangun+Web%2C+REST+API+%26+Bot+WhatsApp" alt="typing" /></p>
+
 <p align="center">
   <picture>
     <img src="./assets/ascii-card.svg" height="315" alt="rivan228 ASCII profile" />
@@ -7,7 +9,7 @@
 
 <br>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Connect With Me</h3>
 
@@ -19,7 +21,7 @@
 
 <br>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Tech Stack & Tools</h3>
 
@@ -33,7 +35,7 @@
 
 <br>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Github Stats</h3>
 
@@ -47,7 +49,7 @@
 
 <br>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Contribution Activity</h3>
 
@@ -60,3 +62,6 @@
   <br>
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rivan228&bg_color=0d1117&color=2dd4bf&line=14b8a6&point=22c55e&area=true&hide_border=true&custom_title=rivan228%27s%20Contribution%20Graph" alt="rivan228 contribution graph" width="100%" />
 </div>
+
+<br>
+
