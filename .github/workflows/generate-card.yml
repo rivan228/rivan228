@@ -1,0 +1,34 @@
+name: Generate Profile Card
+
+on:
+  schedule:
+    - cron: "47 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-card:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate animated skills grid
+        run: python scripts/generate_skills.py
+      - name: Commit skills.svg if changed
+        run: |
+          if git diff --quiet -- assets/skills.svg; then
+            echo "skills.svg unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/skills.svg
+          git commit -m "Update animated skills grid"
+          git push
