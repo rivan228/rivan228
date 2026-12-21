@@ -1,33 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="rivan228 ASCII terminal">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="rivan228 ASCII avatar">
+<!-- avatar-sha256: c0863208cc82adb58bae77324e6870bd4c783f6ee03178d42796c36d9d99bf28 -->
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.row{font-size:8px;fill:#2dd4bf;animation:in .6s ease both}
+@keyframes in{from{opacity:0}to{opacity:1}}
 .blink{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.float{animation:float 3s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-5px)}}
 .scan{animation:scan 4s linear infinite}
 @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(280px)}}
-.fade{animation:fade 1.2s ease both}
-@keyframes fade{from{opacity:0}to{opacity:1}}
 </style>
 <rect x="1" y="1" width="358" height="298" rx="12" fill="#0b1220" stroke="#14b8a6" stroke-width="2"/>
 <rect x="1" y="1" width="358" height="34" rx="12" fill="#111827"/>
 <circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
 <text x="82" y="23" font-size="12" fill="#94a3b8">rivan228@github: ~/profile</text>
 <rect class="scan" x="8" y="40" width="344" height="22" fill="#14b8a6" opacity="0.07"/>
-<g class="float fade" font-size="15" fill="#2dd4bf" text-anchor="middle">
-<text x="180" y="78">    ____      </text>
-<text x="180" y="98">   / __ \     </text>
-<text x="180" y="118">  | |  | |    </text>
-<text x="180" y="138">  | |__| |_   </text>
-<text x="180" y="158">   \____/(_)  </text>
-</g>
-<g class="fade" text-anchor="middle">
-<text x="180" y="192" font-size="22" font-weight="700" fill="#f8fafc">RIVAN228</text>
-<text x="180" y="214" font-size="12" fill="#22c55e">M.Bagus Rivan Saputra</text>
-<text x="180" y="234" font-size="11" fill="#94a3b8">SMK TKJ · Tulungagung</text>
-</g>
-<text x="28" y="272" font-size="13" fill="#22c55e">rivan228@github:~$</text>
-<text x="178" y="272" font-size="13" fill="#e2e8f0">whoami</text>
-<rect class="blink" x="232" y="260" width="8" height="15" fill="#2dd4bf"/>
+<text class="row" style="animation-delay:0.00s" x="180" y="56.0" text-anchor="middle">                                                        </text>
+<text class="row" style="animation-delay:0.05s" x="180" y="62.4" text-anchor="middle">                                                        </text>
+<text class="row" style="animation-delay:0.10s" x="180" y="68.8" text-anchor="middle">    :******************-        :******************-    </text>
+<text class="row" style="animation-delay:0.15s" x="180" y="75.2" text-anchor="middle">    -@@@@@@@@@@@@@@@@@@=        -@@@@@@@@@@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.20s" x="180" y="81.6" text-anchor="middle">    -@@@@@@@@@@@@@@@@@@=        -@@@@@@@@@@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.25s" x="180" y="88.0" text-anchor="middle">    -@@@@@@@@@@@@@@@@@@=        -@@@@@@@@@@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.30s" x="180" y="94.4" text-anchor="middle">    -@@@@@@@@@@@@@@@@@@=        -@@@@@@@@@@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.35s" x="180" y="100.8" text-anchor="middle">     ..................          ..................     </text>
+<text class="row" style="animation-delay:0.40s" x="180" y="107.2" text-anchor="middle">                                                        </text>
+<text class="row" style="animation-delay:0.45s" x="180" y="113.6" text-anchor="middle">                                                        </text>
+<text class="row" style="animation-delay:0.50s" x="180" y="120.0" text-anchor="middle">                                                        </text>
+<text class="row" style="animation-delay:0.55s" x="180" y="126.4" text-anchor="middle">    .---------                            ---------.    </text>
+<text class="row" style="animation-delay:0.60s" x="180" y="132.8" text-anchor="middle">    -@@@@@@@@@.                           @@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.65s" x="180" y="139.2" text-anchor="middle">    -@@@@@@@@@.                           @@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.70s" x="180" y="145.6" text-anchor="middle">    -@@@@@@@@@.                           @@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.75s" x="180" y="152.0" text-anchor="middle">    -@@@@@@@@@.                           @@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.80s" x="180" y="158.4" text-anchor="middle">    -@@@@@@@@@#********-        :*********@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.85s" x="180" y="164.8" text-anchor="middle">    -@@@@@@@@@@@@@@@@@@=        -@@@@@@@@@@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.90s" x="180" y="171.2" text-anchor="middle">    -@@@@@@@@@@@@@@@@@@=        -@@@@@@@@@@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:0.95s" x="180" y="177.6" text-anchor="middle">    -@@@@@@@@@@@@@@@@@@=        -@@@@@@@@@@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:1.00s" x="180" y="184.0" text-anchor="middle">    -@@@@@@@@@@@@@@@@@@+        -@@@@@@@@@@@@@@@@@@=    </text>
+<text class="row" style="animation-delay:1.05s" x="180" y="190.4" text-anchor="middle">     .........@@@@@@@@@@@@@@@@@@@@@@@@@@@@:........     </text>
+<text class="row" style="animation-delay:1.10s" x="180" y="196.8" text-anchor="middle">              @@@@@@@@@@@@@@@@@@@@@@@@@@@@.             </text>
+<text class="row" style="animation-delay:1.15s" x="180" y="203.2" text-anchor="middle">              @@@@@@@@@@@@@@@@@@@@@@@@@@@@.             </text>
+<text class="row" style="animation-delay:1.20s" x="180" y="209.6" text-anchor="middle">              @@@@@@@@@@@@@@@@@@@@@@@@@@@@.             </text>
+<text class="row" style="animation-delay:1.25s" x="180" y="216.0" text-anchor="middle">              *###########################.             </text>
+<text class="row" style="animation-delay:1.30s" x="180" y="222.4" text-anchor="middle">                                                        </text>
+<text class="row" style="animation-delay:1.35s" x="180" y="228.8" text-anchor="middle">                                                        </text>
+<text x="180" y="252" font-size="15" font-weight="700" fill="#f8fafc" text-anchor="middle">RIVAN228</text>
+<text x="180" y="268" font-size="10" fill="#22c55e" text-anchor="middle">status : pelajar smk jurusan tkj</text>
+<text x="28" y="290" font-size="12" fill="#22c55e">rivan228@github:~$</text>
+<text x="172" y="290" font-size="12" fill="#e2e8f0">whoami</text>
+<rect class="blink" x="222" y="279" width="8" height="14" fill="#2dd4bf"/>
 </svg>
